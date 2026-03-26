@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" width="500" height="500">
+  <!-- Background -->
+  <defs>
+    <radialGradient id="chaos" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#1a0033"/>
+      <stop offset="100%" style="stop-color:#0d0d1a"/>
+    </radialGradient>
+  </defs>
+  <rect width="500" height="500" fill="url(#chaos)"/>
+
+  <!-- Chaos Aura -->
+  <circle cx="250" cy="250" r="180" fill="none" stroke="#ff00ff" stroke-width="2" opacity="0.3"/>
+  <circle cx="250" cy="250" r="160" fill="none" stroke="#00ffff" stroke-width="2" opacity="0.2"/>
+
+  <!-- Head -->
+  <circle cx="250" cy="180" r="90" fill="#5C3A1E" stroke="#000" stroke-width="3"/>
+
+  <!-- Crown (Chaotic) -->
+  <polygon points="160,80 180,40 210,70 230,30 250,65 270,30 290,70 320,40 340,80" fill="#FFD700" stroke="#000" stroke-width="2"/>
+  <circle cx="250" cy="50" r="8" fill="#FF4500"/>
+
+  <!-- Eyes (Not Okay) -->
+  <circle cx="210" cy="160" r="20" fill="#000"/>
+  <circle cx="290" cy="160" r="20" fill="#000"/>
+  <circle cx="215" cy="155" r="8" fill="#00FF00"/>
+  <circle cx="295" cy="155" r="8" fill="#FF00FF"/>
+
+  <!-- Mouth (Unhinged) -->
+  <path d="M 220 220 Q 250 260 280 220" stroke="#000" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <line x1="240" y1="220" x2="240" y2="240" stroke="#000" stroke-width="3"/>
+  <line x1="260" y1="220" x2="260" y2="240" stroke="#000" stroke-width="3"/>
+
+  <!-- Body -->
+  <ellipse cx="250" cy="350" rx="100" ry="120" fill="#5C3A1E" stroke="#000" stroke-width="3"/>
+
+  <!-- Chains -->
+  <path d="M 180 280 Q 150 320 160 380" stroke="#FFD700" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <path d="M 320 280 Q 350 320 340 380" stroke="#FFD700" stroke-width="6" fill="none" stroke-linecap="round"/>
+
+  <!-- Crazy Energy Bolts -->
+  <path d="M 100 150 L 120 130 L 110 110" stroke="#FF00FF" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path d="M 400 200 L 380 220 L 390 240" stroke="#00FFFF" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path d="M 150 400 L 140 420 L 160 430" stroke="#FFD700" stroke-width="3" fill="none" stroke-linecap="round"/>
+
+  <!-- Text -->
+  <text x="250" y="480" font-family="Arial Black" font-size="32" font-weight="900" fill="#FFD700" text-anchor="middle" letter-spacing="2">NOT OKAY</text>
+</svg>
